@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Foro de capturas | Pesca en las Rías Baixas</title>
+<link rel="stylesheet" type="text/css" href="css/estilos.css" />
+<link rel="icon" type="image/svg+xml" href="img/logo.svg" />
+</head>
+<body>
+<div id="caja">
+<header>
+<p class="marca"><img src="img/logo.svg" alt="Logotipo de Pesca en las Rías Baixas" width="64" height="64" /> Pesca en las Rías Baixas</p>
+<nav aria-label="Menú principal">
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="estilos.html">Estilos de pesca</a></li>
+<li><a href="spots.html">Spots</a></li>
+<li><a href="especies.html">Especies</a></li>
+<li><a href="foro.html" class="activo">Foro</a></li>
+</ul>
+</nav>
+</header>
+<div id="contenido">
+<main>
+<h1>Foro de capturas</h1>
+<p class="sub">Envía tu captura y, tras revisarla, aparecerá en el muro.</p>
+<section>
+<h2>Publica tu captura</h2>
+<form name="capturas" method="post" action="gracias.html" enctype="multipart/form-data" data-netlify="true">
+<fieldset>
+<legend>Datos de la captura</legend>
+<p><label for="nombre">Nombre o alias</label><br /><input type="text" id="nombre" name="nombre" maxlength="30" required /></p>
+<p><label for="ria">Ría</label><br /><select id="ria" name="ria"><option>Vigo</option><option>Pontevedra</option><option>Arousa</option><option>Muros e Noia</option></select></p>
+<p><label for="spot">Spot</label><br /><input type="text" id="spot" name="spot" maxlength="60" required placeholder="Ej.: Playa de Samil" /></p>
+<p><label for="especie">Especie</label><br /><select id="especie" name="especie"><option>Lubina</option><option>Dorada</option><option>Sargo</option><option>Jurel</option><option>Caballa</option><option>Sepia</option><option>Calamar</option><option>Otra</option></select></p>
+<p><label for="tecnica">Técnica</label><br /><select id="tecnica" name="tecnica"><option>Surfcasting</option><option>Spinning</option><option>Embarcación</option><option>Muelle o espigón</option><option>Potera</option></select></p>
+<p><label for="peso">Peso (kg, opcional)</label><br /><input type="number" id="peso" name="peso" min="0" max="50" step="0.1" /></p>
+<p><label for="foto">Foto (opcional)</label><br /><input type="file" id="foto" name="foto" accept="image/*" /></p>
+<p><label for="texto">Comentario</label><br /><textarea id="texto" name="texto" rows="4" cols="40" maxlength="500" required placeholder="Cebo, hora, marea, cómo llegar..."></textarea></p>
+<p><input type="submit" value="Enviar captura" /> <input type="reset" value="Limpiar" /></p>
+</fieldset>
+</form>
+</section>
+<section>
+<h2>Muro de capturas</h2>
+<p class="aviso">Aún no hay capturas publicadas. ¡Envía la primera!</p>
+<!-- PLANTILLA: cuando recibas una captura, copia este bloque aquí encima del aviso y rellénalo.
+<article class="post">
+<h3>Nombre del pescador</h3>
+<span class="etiquetas">Ría</span> <span class="etiquetas">Spot</span> <span class="etiquetas">Especie · 1.2 kg</span> <span class="etiquetas">Técnica</span>
+<img src="img/captura1.jpg" alt="Descripción de la foto" />
+<p>Comentario del pescador.</p>
+<p class="fecha">15/12/2026</p>
+</article>
+-->
+</section>
+</main>
+
+</div>
+<footer>
+<p>&copy; 2026 Pesca en las Rías Baixas &middot; Proyecto de HTML5 + CSS3 Izan Vidal Martínez y Yeray González Casal&middot; Consulta siempre la normativa vigente de la Xunta de Galicia.</p>
+<p>Enlaces: <a href="https://www.xunta.gal" target="_blank" rel="noopener">Xunta de Galicia</a> &middot; <a href="https://www.pescadegalicia.gal" target="_blank" rel="noopener">Pesca de Galicia</a> &middot; <a href="https://www.aemet.es" target="_blank" rel="noopener">AEMET</a></p>
+</footer>
+</div>
+</body>
+</html>

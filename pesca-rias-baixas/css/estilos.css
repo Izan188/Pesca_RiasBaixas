@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css?family=Merriweather|Open+Sans");
+/* PALETA (Rías Baixas): azul Atlántico #0A3D62 y celeste #1E88C7 (mar y bandera de Galicia), rojo #C8102E y blanco (bandera de Vigo), gris granito #EEF1F3 */
+body{margin:0;background-color:#EEF1F3;color:#1b2630;font-family:"Open Sans",Arial,sans-serif;font-size:1.05em;line-height:1.6}
+#caja{width:94%;max-width:1000px;margin:0 auto;background-color:#fff}
+h1,h2,h3,.marca{font-family:"Merriweather",Georgia,serif;color:#0A3D62}
+h1{font-size:2em;margin-top:0}
+h2{font-size:1.4em;border-bottom:3px solid #C8102E;padding-bottom:.2em}
+/* Enlaces del texto (orden LVHA, como en los apuntes) */
+a:link{color:#0B66A3}
+a:visited{color:#0B66A3}
+a:hover{color:#C8102E}
+a:active{color:#8a0b20}
+/* Cabecera: logo + título, y menú en barra */
+header{background-color:#0A3D62;border-bottom:5px solid #C8102E;padding:1em 1em 0 1em}
+.marca{color:#fff;font-size:1.5em;margin:0 0 .6em 0}
+.marca img{vertical-align:middle;margin-right:.4em}
+nav ul{list-style-type:none;margin:0;padding:0}
+header nav li{display:inline}
+/* Importante: a:link tiene más especificidad que 'header nav a'; por eso se escriben :link y :visited */
+header nav a:link,header nav a:visited{display:inline-block;padding:.7em 1.1em;color:#fff;font-weight:bold;text-decoration:none;border-bottom:4px solid transparent}
+header nav a:hover{background-color:#1E88C7;color:#fff}
+header nav a.activo:link,header nav a.activo:visited{border-bottom-color:#C8102E;background-color:#164f7a}
+/* Contenido a todo el ancho (sin barra lateral) */
+main{padding:1.5em 6%}
+footer{background-color:#0A3D62;color:#fff;text-align:center;padding:1em;font-size:.9em;border-top:5px solid #C8102E}
+footer p{margin:.3em 0}
+footer a:link,footer a:visited{color:#fff}
+.sub{font-style:italic;color:#455a69}
+article{background-color:#EEF1F3;border-left:5px solid #1E88C7;padding:.3em 1em;margin:1em 0;border-radius:6px}
+article:nth-of-type(even){border-left-color:#C8102E}
+.aviso{background-color:#fdecee;border:1px solid #C8102E;padding:.6em 1em;border-radius:6px}
+blockquote{margin:1em 0;padding:.5em 1em;border-left:5px solid #C8102E;background-color:#EEF1F3;font-style:italic}
+dt{font-weight:bold;color:#0A3D62;margin-top:.6em}
+dd{margin-left:1.5em}
+table{border-collapse:collapse;width:100%}
+caption{font-weight:bold;padding:.5em;color:#0A3D62}
+th,td{border:1px solid #c3ccd2;padding:.5em;text-align:left}
+th{background-color:#0A3D62;color:#fff}
+tr:nth-child(even){background-color:#EEF1F3}
+tr:hover{background-color:#d8e9f4}
+/* Formulario */
+fieldset{border:2px solid #0A3D62;border-radius:8px}
+legend{font-weight:bold;color:#0A3D62}
+input[type="text"],input[type="number"],textarea,select{width:90%;max-width:420px;padding:.4em;border:1px solid #8aa;border-radius:4px;font-family:inherit;font-size:1em}
+input:focus,textarea:focus,select:focus{background-color:#fff8e1;border-color:#C8102E}
+input[type="submit"],button{padding:.6em 1.4em;border:none;border-radius:6px;background-color:#C8102E;color:#fff;font-size:1em;font-weight:bold;cursor:pointer}
+input[type="submit"]:hover,button:hover{background-color:#8a0b20}
+/* Muro del foro: cada captura es una burbuja de chat */
+#muro article.post{background-color:#fff;border:2px solid #1E88C7;border-left-width:2px;border-radius:14px 14px 14px 2px;padding:.6em 1em}
+.post h3{margin:0;font-size:1.1em}
+.etiquetas{font-size:.85em;color:#fff;background-color:#0A3D62;display:inline-block;padding:.1em .7em;border-radius:12px;margin:.2em .2em .2em 0}
+.post img{max-width:100%;border-radius:8px;display:block;margin:.5em 0}
+.post .fecha{font-size:.8em;color:#455a69}
+/* Móvil */
+@media screen and (max-width:640px){
+#caja{width:100%}
+header nav a:link,header nav a:visited{display:block;border-bottom:1px solid #1E88C7}
+main{padding:1em 4%}
+}
